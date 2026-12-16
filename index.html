@@ -1,24 +1,28 @@
 
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Rafat Ameen Qahtan | Biomedical Engineer & Healthcare Technology</title>
 
-  <meta name="description" content="Official portfolio of Rafat Ameen Qahtan, Biomedical Engineer interested in Clinical Engineering, Healthcare Technology Management, AI in Healthcare, medical devices and healthcare cybersecurity.">
+  <meta name="description" content="Official professional portfolio of Rafat Ameen Qahtan, Biomedical Engineer exploring clinical engineering, healthcare technology, AI in healthcare, management, and innovation.">
   <meta name="author" content="Rafat Ameen Qahtan">
-  <meta name="keywords" content="Rafat Ameen Qahtan, Biomedical Engineer, HTM, Clinical Engineering, Medical Equipment, AI in Healthcare, Healthcare Cybersecurity, MEDIX SOLUTIONS">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#071426">
+
   <link rel="canonical" href="https://rafatalqhtani-svg.github.io/">
 
-  <meta property="og:title" content="Rafat Ameen Qahtan | Biomedical Engineer">
-  <meta property="og:description" content="Biomedical Engineering, Healthcare Technology Management, AI and Innovation.">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Rafat Ameen Qahtan | Engineering, Technology & Innovation">
+  <meta property="og:description" content="A multidisciplinary professional journey at the intersection of biomedical engineering, healthcare technology, business, and innovation.">
   <meta property="og:url" content="https://rafatalqhtani-svg.github.io/">
 
-  <meta name="theme-color" content="#071426">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
   {
@@ -27,11 +31,12 @@
     "name": "Rafat Ameen Qahtan",
     "alternateName": "رأفت أمين قائد قحطان",
     "url": "https://rafatalqhtani-svg.github.io/",
-    "email": "bmerafat@gmail.com",
+    "email": "mailto:bmerafat@gmail.com",
     "jobTitle": "Biomedical Engineer",
-    "description": "Biomedical Engineer interested in Clinical Engineering, Healthcare Technology Management, AI in Healthcare and Healthcare Cybersecurity.",
+    "description": "Biomedical Engineer interested in clinical engineering, healthcare technology management, AI in healthcare, medical devices, management, and innovation.",
     "sameAs": [
-      "https://www.linkedin.com/in/bme-rafat-ameen-11a883421"
+      "https://www.linkedin.com/in/bme-rafat-ameen-11a883421",
+      "https://github.com/rafatalqhtani-svg"
     ],
     "knowsAbout": [
       "Biomedical Engineering",
@@ -39,7 +44,12 @@
       "Healthcare Technology Management",
       "Medical Equipment Maintenance",
       "Artificial Intelligence in Healthcare",
-      "Healthcare Cybersecurity"
+      "Healthcare Cybersecurity",
+      "Health Informatics",
+      "Medical Device Safety",
+      "Entrepreneurship",
+      "Marketing",
+      "Education and Research"
     ]
   }
   </script>
@@ -47,739 +57,1055 @@
   <style>
     :root {
       --bg: #071426;
+      --bg-soft: #0a1a30;
       --panel: #0d2038;
-      --panel2: #102943;
+      --panel-light: #112944;
       --blue: #42b9f5;
       --cyan: #54e0d0;
-      --white: #f4f8ff;
-      --muted: #a5b5c9;
-      --border: rgba(255,255,255,.1);
+      --text: #edf5ff;
+      --muted: #a2b3c9;
+      --border: rgba(148, 184, 220, .15);
+      --max: 1160px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--white);
-      line-height: 1.8;
+      background:
+        radial-gradient(circle at 80% 10%, rgba(66,185,245,.09), transparent 30%),
+        radial-gradient(circle at 5% 50%, rgba(84,224,208,.06), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Inter", sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
     }
 
-    a { color: inherit; text-decoration: none; }
+    body[dir="rtl"] {
+      font-family: "Cairo", sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
 
     .container {
-      width: min(1120px, 90%);
+      width: min(92%, var(--max));
       margin: auto;
     }
 
-    header {
+    .section {
+      padding: 95px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 42px;
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    [dir="rtl"] .eyebrow {
+      letter-spacing: 0;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.25;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin-bottom: 14px;
+    }
+
+    .section-heading p,
+    .muted {
+      color: var(--muted);
+    }
+
+    .accent {
+      color: var(--blue);
+    }
+
+    .gradient-text {
+      background: linear-gradient(100deg, var(--blue), var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(7,20,38,.95);
+      background: rgba(7,20,38,.88);
+      backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(15px);
     }
 
-    nav {
+    .nav {
       min-height: 76px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 22px;
     }
 
-    .logo {
-      font-size: 20px;
+    .brand {
+      font-size: 1.12rem;
       font-weight: 800;
-      letter-spacing: 1px;
+      white-space: nowrap;
     }
 
-    .logo span { color: var(--blue); }
+    .brand span {
+      color: var(--blue);
+    }
 
     .nav-links {
       display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
       align-items: center;
-      font-size: 13px;
-      color: var(--muted);
+      gap: 23px;
     }
 
-    .nav-links a:hover { color: var(--cyan); }
+    .nav-links a {
+      color: var(--muted);
+      font-size: .87rem;
+      transition: color .2s;
+    }
 
-    .lang-btn {
-      background: var(--blue);
-      border: none;
-      padding: 9px 15px;
-      border-radius: 7px;
-      color: #061426;
-      font-weight: bold;
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--cyan);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .language-btn,
+    .menu-btn {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 9px 13px;
       cursor: pointer;
     }
 
+    .menu-btn {
+      display: none;
+      font-size: 1.2rem;
+    }
+
     .hero {
-      min-height: 620px;
+      min-height: 680px;
       display: flex;
       align-items: center;
-      padding: 90px 0;
-      background:
-        radial-gradient(ellipse at 85% 20%, rgba(43,153,220,.17), transparent 40%),
-        linear-gradient(140deg,#071426,#0c2440);
+      padding: 100px 0 85px;
+      position: relative;
     }
 
-    .hero-content { max-width: 850px; }
+    .hero-content {
+      max-width: 850px;
+    }
 
-    .eyebrow {
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
       color: var(--cyan);
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      background: rgba(84,224,208,.08);
+      border: 1px solid rgba(84,224,208,.2);
+      border-radius: 30px;
+      padding: 7px 15px;
+      font-size: .82rem;
+      margin-bottom: 28px;
     }
 
-    h1 {
-      font-size: clamp(38px,7vw,72px);
-      line-height: 1.15;
-      margin: 22px 0;
+    .availability::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 7vw, 5.2rem);
+      font-weight: 800;
       letter-spacing: -2px;
+      margin-bottom: 22px;
     }
 
-    h1 span { color: var(--blue); }
-
-    .hero h2 {
-      font-size: clamp(17px,3vw,24px);
-      color: #c4d6e9;
-      font-weight: 500;
-      margin-bottom: 20px;
+    [dir="rtl"] .hero h1 {
+      letter-spacing: 0;
     }
 
-    .hero p {
-      max-width: 720px;
+    .hero-role {
+      font-size: clamp(1.05rem, 2.5vw, 1.5rem);
+      color: var(--blue);
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero-description {
+      max-width: 730px;
+      font-size: 1.06rem;
       color: var(--muted);
-      font-size: 16px;
+      margin-bottom: 34px;
     }
 
-    .actions {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 32px;
+      gap: 13px;
     }
 
     .btn {
-      padding: 12px 22px;
-      border-radius: 7px;
-      font-weight: bold;
-      display: inline-block;
-      border: 1px solid var(--blue);
-      transition: .2s;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 23px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: .92rem;
+      border: 1px solid transparent;
+      transition: transform .2s, background .2s;
     }
 
-    .btn.primary {
-      background: var(--blue);
-      color: #071426;
+    .btn:hover {
+      transform: translateY(-3px);
     }
 
-    .btn:hover { transform: translateY(-3px); }
-
-    section { padding: 85px 0; }
-
-    .section-title {
-      margin-bottom: 35px;
+    .btn-primary {
+      color: #041526;
+      background: linear-gradient(100deg, var(--blue), var(--cyan));
     }
 
-    .section-title small {
-      color: var(--cyan);
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .section-title h2 {
-      font-size: clamp(28px,4vw,38px);
-      margin-top: 7px;
-    }
-
-    .section-title p {
-      color: var(--muted);
-      margin-top: 8px;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr;
-      gap: 25px;
-    }
-
-    .panel {
+    .btn-outline {
+      border-color: var(--border);
       background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 28px;
-      border-radius: 14px;
     }
 
-    .panel p { color: var(--muted); }
+    .hero-note {
+      margin-top: 65px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .9rem;
+    }
 
-    .facts {
+    .pillars-grid,
+    .cards-grid {
       display: grid;
-      gap: 14px;
-    }
-
-    .fact {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-    }
-
-    .fact strong {
-      display: block;
-      color: var(--cyan);
-      font-size: 12px;
-      text-transform: uppercase;
-    }
-
-    .fact span { font-size: 15px; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 18px;
     }
 
-    .item {
+    .card {
+      background: linear-gradient(145deg, var(--panel), rgba(13,32,56,.65));
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      padding: 26px;
+      transition: transform .25s, border-color .25s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(66,185,245,.45);
+    }
+
+    .card-icon {
+      width: 47px;
+      height: 47px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: rgba(66,185,245,.11);
+      color: var(--cyan);
+      font-size: 1.35rem;
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 11px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: .91rem;
+    }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .focus-panel {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
-      transition: .25s;
-    }
-
-    .item:hover {
-      transform: translateY(-5px);
-      border-color: var(--blue);
-    }
-
-    .item .icon {
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .item h3 { margin-bottom: 9px; font-size: 18px; }
-
-    .item p { color: var(--muted); font-size: 14px; }
-
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 11px;
-    }
-
-    .skill {
-      background: var(--panel2);
-      border: 1px solid var(--border);
-      padding: 9px 15px;
-      border-radius: 30px;
-      font-size: 13px;
-      color: #d9eafa;
-    }
-
-    .project-feature {
-      background: linear-gradient(130deg,#102d4c,#0d2038);
-      border: 1px solid rgba(66,185,245,.3);
       border-radius: 18px;
-      padding: 35px;
+      padding: 27px;
     }
 
-    .project-feature h3 {
-      color: var(--cyan);
-      font-size: 30px;
-      margin: 10px 0;
+    .focus-panel h3 {
+      margin-bottom: 18px;
     }
 
-    .project-feature p {
+    .focus-list {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .focus-list li {
       color: var(--muted);
-      max-width: 800px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
     }
 
-    .project-tag {
+    .focus-list li::before {
+      content: "✦";
+      color: var(--cyan);
+    }
+
+    .project-card {
+      overflow: hidden;
+    }
+
+    .project-label {
       display: inline-block;
       color: var(--cyan);
-      border: 1px solid rgba(84,224,208,.35);
-      padding: 5px 12px;
-      border-radius: 20px;
-      font-size: 12px;
+      font-size: .75rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-transform: uppercase;
     }
 
-    .timeline {
-      border-left: 2px solid var(--blue);
-      padding-left: 25px;
-      display: grid;
-      gap: 28px;
+    .project-card h3 {
+      margin-bottom: 13px;
     }
 
-    .timeline-item h3 { font-size: 19px; }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
 
-    .timeline-item p {
+    .tag {
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 5px 11px;
+      font-size: .75rem;
       color: var(--muted);
-      font-size: 14px;
     }
 
-    .timeline-item small { color: var(--cyan); }
+    .notice {
+      border-inline-start: 3px solid var(--blue);
+      background: rgba(66,185,245,.07);
+      padding: 15px 18px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .experience-list {
+      display: grid;
+      gap: 17px;
+    }
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 18px;
+      padding: 24px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .experience-marker {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      color: var(--cyan);
+      background: rgba(84,224,208,.09);
+      border-radius: 12px;
+      font-size: 1.15rem;
+    }
+
+    .experience-item h3 {
+      margin-bottom: 7px;
+    }
+
+    .experience-item p {
+      color: var(--muted);
+      font-size: .91rem;
+    }
+
+    .initiative {
+      background:
+        linear-gradient(120deg, rgba(66,185,245,.12), rgba(84,224,208,.04)),
+        var(--panel);
+      border: 1px solid rgba(66,185,245,.25);
+      border-radius: 22px;
+      padding: clamp(27px, 5vw, 52px);
+    }
+
+    .initiative h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    .initiative p {
+      color: var(--muted);
+      max-width: 760px;
+      margin-bottom: 20px;
+    }
+
+    .coming-soon {
+      opacity: .92;
+      border-style: dashed;
+    }
+
+    .coming-label {
+      color: var(--cyan);
+      font-size: .75rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
 
     .contact-box {
-      text-align: center;
-      padding: 50px 25px;
-      background: linear-gradient(140deg,#102943,#0d2038);
+      background: linear-gradient(120deg, #102b49, #0c2038);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 22px;
+      padding: clamp(30px, 5vw, 55px);
+      text-align: center;
     }
 
     .contact-box p {
       color: var(--muted);
-      margin: 12px auto 25px;
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 13px;
     }
 
     footer {
-      padding: 30px 0;
-      text-align: center;
       border-top: 1px solid var(--border);
+      padding: 30px 0;
       color: var(--muted);
-      font-size: 13px;
+      font-size: .83rem;
+      text-align: center;
     }
 
-    body.ar { direction: rtl; }
-
-    body.ar .nav-links { direction: rtl; }
-
-    body.ar .timeline {
-      border-left: none;
-      border-right: 2px solid var(--blue);
-      padding-left: 0;
-      padding-right: 25px;
+    .mobile-menu {
+      display: none;
+      padding: 10px 4%;
+      border-top: 1px solid var(--border);
+      background: var(--bg-soft);
     }
 
-    body.ar .eyebrow { letter-spacing: 0; }
-
-    @media(max-width:800px) {
-      .nav-links { display: none; }
-      .about-grid { grid-template-columns: 1fr; }
-      .grid { grid-template-columns: repeat(2,1fr); }
-      .hero { min-height: 530px; }
+    .mobile-menu.open {
+      display: grid;
+      gap: 0;
     }
 
-    @media(max-width:520px) {
-      .grid { grid-template-columns: 1fr; }
-      section { padding: 60px 0; }
-      .project-feature { padding: 23px; }
+    .mobile-menu a {
+      padding: 11px 0;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-btn {
+        display: inline-block;
+      }
+
+      .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .pillars-grid,
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 580px) {
+      .section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 85px 0 65px;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .pillars-grid,
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-note {
+        margin-top: 45px;
+      }
+
+      .experience-item {
+        grid-template-columns: 38px 1fr;
+        padding: 18px;
+        gap: 13px;
+      }
+
+      .experience-marker {
+        width: 36px;
+        height: 36px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
     }
   </style>
 </head>
 
 <body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">RA<span>.</span>Q</a>
 
-<header>
-  <div class="container">
-    <nav>
-      <a href="#" class="logo">RAFAT<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+        <a href="#pillars" data-en="Expertise" data-ar="المجالات">Expertise</a>
+        <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+        <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#knowledge" data-en="Knowledge" data-ar="المعرفة">Knowledge</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+      </nav>
 
-      <div class="nav-links">
-        <a href="#about" data-ar="نبذة عني" data-en="About">About</a>
-        <a href="#expertise" data-ar="التخصصات" data-en="Expertise">Expertise</a>
-        <a href="#experience" data-ar="الخبرة" data-en="Experience">Experience</a>
-        <a href="#projects" data-ar="المشاريع" data-en="Projects">Projects</a>
-        <a href="#medix">MEDIX</a>
-        <a href="#contact" data-ar="تواصل" data-en="Contact">Contact</a>
+      <div class="nav-actions">
+        <button class="language-btn" id="languageBtn" type="button" aria-label="Switch language">العربية</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
       </div>
+    </div>
 
-      <button class="lang-btn" onclick="toggleLanguage()">العربية</button>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+      <a href="#pillars" data-en="Expertise" data-ar="المجالات">Expertise</a>
+      <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#knowledge" data-en="Knowledge" data-ar="المعرفة">Knowledge</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
     </nav>
-  </div>
-</header>
+  </header>
 
-<main>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <div class="availability" data-en="Biomedical Engineering · Technology · Innovation" data-ar="الهندسة الطبية الحيوية · التكنولوجيا · الابتكار">
+          Biomedical Engineering · Technology · Innovation
+        </div>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow" data-ar="الهندسة الطبية والابتكار الصحي" data-en="Biomedical Engineering & Healthcare Innovation">
-        Biomedical Engineering & Healthcare Innovation
-      </div>
+        <h1>
+          Rafat Ameen<br>
+          <span class="gradient-text">Qahtan</span>
+        </h1>
 
-      <h1>Rafat Ameen <span>Qahtan</span></h1>
+        <div class="hero-role" data-en="Biomedical Engineer | Healthcare Technology & AI | Management & Innovation" data-ar="مهندس طبي حيوي | التكنولوجيا الصحية والذكاء الاصطناعي | الإدارة والابتكار">
+          Biomedical Engineer | Healthcare Technology & AI | Management & Innovation
+        </div>
 
-      <h2 data-ar="مهندس طبي حيوي | الهندسة السريرية وإدارة التكنولوجيا الصحية | الذكاء الاصطناعي في الرعاية الصحية"
-          data-en="Biomedical Engineer | Clinical Engineering & HTM | AI in Healthcare">
-        Biomedical Engineer | Clinical Engineering & HTM | AI in Healthcare
-      </h2>
-
-      <p data-ar="أعمل على الجمع بين الهندسة الطبية والتكنولوجيا والابتكار لتحسين موثوقية الأجهزة الطبية وكفاءة المنشآت الصحية، مع اهتمام بتطبيقات الذكاء الاصطناعي والأمن السيبراني في الرعاية الصحية."
-         data-en="I explore the intersection of biomedical engineering, healthcare technology and innovation, with interests in medical equipment reliability, artificial intelligence and cybersecurity in healthcare.">
-        I explore the intersection of biomedical engineering, healthcare technology and innovation, with interests in medical equipment reliability, artificial intelligence and cybersecurity in healthcare.
-      </p>
-
-      <div class="actions">
-        <a class="btn primary" href="#projects" data-ar="استكشف أعمالي" data-en="Explore My Work">Explore My Work</a>
-        <a class="btn" href="mailto:bmerafat@gmail.com" data-ar="تواصل معي" data-en="Contact Me">Contact Me</a>
-        <a class="btn" href="https://www.linkedin.com/in/bme-rafat-ameen-11a883421" target="_blank">LinkedIn ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="container">
-    <div class="section-title">
-      <small>01 / ABOUT ME</small>
-      <h2 data-ar="من أنا؟" data-en="Who I Am">Who I Am</h2>
-      <p data-ar="هويتي المهنية ورؤيتي" data-en="My professional identity and vision">My professional identity and vision</p>
-    </div>
-
-    <div class="about-grid">
-      <div class="panel">
-        <h3 data-ar="نبذة مهنية" data-en="Professional Profile">Professional Profile</h3>
-        <br>
-        <p data-ar="رأفت أمين قائد قحطان، مهندس طبي حيوي، حاصل على درجة البكالوريوس في الهندسة الطبية الحيوية. أهتم بإدارة التكنولوجيا الصحية والهندسة السريرية وصيانة الأجهزة الطبية، وأسعى إلى تطوير حلول تجمع بين الهندسة والبرمجيات والذكاء الاصطناعي."
-           data-en="Rafat Ameen Qahtan is a Biomedical Engineer with a Bachelor's degree in Biomedical Engineering. His interests include Healthcare Technology Management, Clinical Engineering, medical equipment maintenance, software development and AI-driven healthcare solutions.">
-          Rafat Ameen Qahtan is a Biomedical Engineer with a Bachelor's degree in Biomedical Engineering. His interests include Healthcare Technology Management, Clinical Engineering, medical equipment maintenance, software development and AI-driven healthcare solutions.
+        <p class="hero-description"
+           data-en="Engineering Mind. Business Vision. Innovative Thinking. Exploring the intersection of biomedical engineering, healthcare technology, artificial intelligence, and business to contribute to better healthcare solutions."
+           data-ar="عقلية هندسية، ورؤية إدارية وتجارية، وتفكير ابتكاري. أعمل على استكشاف نقاط الالتقاء بين الهندسة الطبية الحيوية والتكنولوجيا الصحية والذكاء الاصطناعي والأعمال، للمساهمة في تطوير حلول صحية أفضل.">
+          Engineering Mind. Business Vision. Innovative Thinking. Exploring the intersection of biomedical engineering, healthcare technology, artificial intelligence, and business to contribute to better healthcare solutions.
         </p>
-        <br>
-        <p data-ar="أؤمن بأن التكنولوجيا الطبية ليست مجرد أجهزة، بل منظومة متكاملة تبدأ من الاحتياج وتنتهي بسلامة المريض وجودة الخدمة الصحية."
-           data-en="I believe healthcare technology is more than equipment: it is an integrated system connecting clinical needs, engineering, patient safety and quality of care.">
-          I believe healthcare technology is more than equipment: it is an integrated system connecting clinical needs, engineering, patient safety and quality of care.
-        </p>
-      </div>
 
-      <div class="panel facts">
-        <div class="fact">
-          <strong>NAME</strong>
-          <span>Rafat Ameen Qahtan</span>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects" data-en="Explore My Work →" data-ar="استكشف أعمالي ←">Explore My Work →</a>
+          <a class="btn btn-outline" href="#contact" data-en="Get in Touch" data-ar="تواصل معي">Get in Touch</a>
         </div>
-        <div class="fact">
-          <strong>FIELD</strong>
-          <span data-ar="الهندسة الطبية الحيوية" data-en="Biomedical Engineering">Biomedical Engineering</span>
-        </div>
-        <div class="fact">
-          <strong>EDUCATION</strong>
-          <span data-ar="بكالوريوس الهندسة الطبية الحيوية" data-en="Bachelor's Degree in Biomedical Engineering">Bachelor's Degree in Biomedical Engineering</span>
-        </div>
-        <div class="fact">
-          <strong>EMAIL</strong>
-          <span>bmerafat@gmail.com</span>
-        </div>
-        <div class="fact">
-          <strong>LOCATION</strong>
-          <span>Yemen</span>
+
+        <div class="hero-note"
+             data-en="A professional journey built on engineering knowledge, practical learning, continuous development, and the pursuit of meaningful innovation."
+             data-ar="رحلة مهنية تقوم على المعرفة الهندسية والتعلم العملي والتطوير المستمر والسعي نحو ابتكار ذي أثر حقيقي.">
+          A professional journey built on engineering knowledge, practical learning, continuous development, and the pursuit of meaningful innovation.
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="expertise" style="background:#091a2e">
-  <div class="container">
-    <div class="section-title">
-      <small>02 / EXPERTISE</small>
-      <h2 data-ar="مجالات الاهتمام والخبرة" data-en="Areas of Expertise & Interest">Areas of Expertise & Interest</h2>
-    </div>
+    <section class="section container" id="pillars">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="Areas of Interest" data-ar="مجالات الاهتمام">Areas of Interest</div>
+        <h2 data-en="Six Dimensions of <span class='gradient-text'>My Journey</span>" data-ar="ستة أبعاد في <span class='gradient-text'>رحلتي المهنية</span>">
+          Six Dimensions of <span class="gradient-text">My Journey</span>
+        </h2>
+        <p data-en="A multidisciplinary perspective connecting engineering, technology, business, and knowledge." data-ar="رؤية متعددة المجالات تربط بين الهندسة والتكنولوجيا والأعمال والمعرفة.">
+          A multidisciplinary perspective connecting engineering, technology, business, and knowledge.
+        </p>
+      </div>
 
-    <div class="grid">
-      <div class="item">
-        <div class="icon">⚙️</div>
-        <h3>Healthcare Technology Management</h3>
-        <p>HTM, medical equipment lifecycle, asset management and maintenance planning.</p>
-      </div>
-      <div class="item">
-        <div class="icon">🏥</div>
-        <h3>Clinical Engineering</h3>
-        <p>Clinical equipment support, hospital technology and patient safety.</p>
-      </div>
-      <div class="item">
-        <div class="icon">🔧</div>
-        <h3>Medical Equipment Maintenance</h3>
-        <p>Preventive maintenance, troubleshooting and technical support.</p>
-      </div>
-      <div class="item">
-        <div class="icon">🤖</div>
-        <h3>AI in Healthcare</h3>
-        <p>Deep learning, medical image analysis and explainable AI.</p>
-      </div>
-      <div class="item">
-        <div class="icon">🔐</div>
-        <h3>Healthcare Cybersecurity</h3>
-        <p>Interest in medical device security, healthcare systems and connected medical technologies.</p>
-      </div>
-      <div class="item">
-        <div class="icon">📊</div>
-        <h3>Healthcare Innovation</h3>
-        <p>Digital health, health informatics and technology-driven solutions.</p>
-      </div>
-    </div>
+      <div class="pillars-grid">
+        <article class="card">
+          <div class="card-icon">⚕</div>
+          <h3 data-en="Biomedical Engineering" data-ar="الهندسة الطبية الحيوية">Biomedical Engineering</h3>
+          <p data-en="Medical equipment, clinical engineering, maintenance, safety, and healthcare technology management." data-ar="الأجهزة الطبية والهندسة السريرية والصيانة والسلامة وإدارة التكنولوجيا الصحية.">
+            Medical equipment, clinical engineering, maintenance, safety, and healthcare technology management.
+          </p>
+        </article>
 
-    <br><br>
-    <h3 data-ar="المهارات والأدوات" data-en="Skills & Technologies">Skills & Technologies</h3>
-    <br>
-    <div class="skills">
-      <span class="skill">Preventive Maintenance</span>
-      <span class="skill">Corrective Maintenance</span>
-      <span class="skill">Troubleshooting</span>
-      <span class="skill">IEC 60601</span>
-      <span class="skill">Medical Devices</span>
-      <span class="skill">HTM</span>
-      <span class="skill">Python</span>
-      <span class="skill">TensorFlow</span>
-      <span class="skill">Flutter</span>
-      <span class="skill">Flask</span>
-      <span class="skill">Grad-CAM</span>
-      <span class="skill">Medical Imaging</span>
-      <span class="skill">Healthcare Cybersecurity</span>
-      <span class="skill">Health Informatics</span>
-    </div>
-  </div>
-</section>
+        <article class="card">
+          <div class="card-icon">⌘</div>
+          <h3 data-en="Healthcare Technology & AI" data-ar="التكنولوجيا الصحية والذكاء الاصطناعي">Healthcare Technology & AI</h3>
+          <p data-en="Artificial intelligence, digital health, health informatics, medical device connectivity, and cybersecurity." data-ar="الذكاء الاصطناعي والصحة الرقمية والمعلوماتية الصحية وربط الأجهزة الطبية والأمن السيبراني.">
+            Artificial intelligence, digital health, health informatics, medical device connectivity, and cybersecurity.
+          </p>
+        </article>
 
-<section id="experience">
-  <div class="container">
-    <div class="section-title">
-      <small>03 / EXPERIENCE</small>
-      <h2 data-ar="الخبرات والتطبيق العملي" data-en="Experience & Practical Exposure">Experience & Practical Exposure</h2>
-      <p data-ar="تجارب عملية وتدريبية في بيئات الأجهزة الطبية والرعاية الصحية"
-         data-en="Practical and training exposure in medical equipment and healthcare environments.">
-        Practical and training exposure in medical equipment and healthcare environments.
+        <article class="card">
+          <div class="card-icon">◈</div>
+          <h3 data-en="Management & Leadership" data-ar="الإدارة والقيادة">Management & Leadership</h3>
+          <p data-en="Project coordination, strategic thinking, operations, planning, and organizational development." data-ar="تنسيق المشاريع والتفكير الاستراتيجي والعمليات والتخطيط والتطوير المؤسسي.">
+            Project coordination, strategic thinking, operations, planning, and organizational development.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">✧</div>
+          <h3 data-en="Marketing & Branding" data-ar="التسويق وبناء العلامات">Marketing & Branding</h3>
+          <p data-en="Digital marketing, content strategy, personal branding, communication, and customer experience." data-ar="التسويق الرقمي واستراتيجية المحتوى والهوية الشخصية والتواصل وتجربة العملاء.">
+            Digital marketing, content strategy, personal branding, communication, and customer experience.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">↗</div>
+          <h3 data-en="Entrepreneurship" data-ar="ريادة الأعمال">Entrepreneurship</h3>
+          <p data-en="Developing ideas into practical initiatives, exploring business opportunities, and building solutions." data-ar="تحويل الأفكار إلى مبادرات عملية واستكشاف الفرص التجارية وبناء الحلول.">
+            Developing ideas into practical initiatives, exploring business opportunities, and building solutions.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⌘</div>
+          <h3 data-en="Education & Research" data-ar="التعليم والبحث">Education & Research</h3>
+          <p data-en="Knowledge sharing, professional training, applied research, and continuous learning." data-ar="نقل المعرفة والتدريب المهني والبحث التطبيقي والتعلم المستمر.">
+            Knowledge sharing, professional training, applied research, and continuous learning.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="About Me" data-ar="من أنا">About Me</div>
+        <h2 data-en="Where Engineering Meets <span class='gradient-text'>Possibility</span>" data-ar="حيث تلتقي الهندسة بـ <span class='gradient-text'>الفرص</span>">
+          Where Engineering Meets <span class="gradient-text">Possibility</span>
+        </h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-copy">
+          <p data-en="I am a Biomedical Engineering graduate with an interest in clinical engineering, medical equipment, and healthcare technology. My learning journey combines academic foundations with practical exposure to medical equipment environments."
+             data-ar="أنا خريج هندسة طبية حيوية، أهتم بالهندسة السريرية والأجهزة الطبية والتكنولوجيا الصحية. تجمع رحلتي التعليمية بين الأساس الأكاديمي والتعرض العملي لبيئات الأجهزة الطبية.">
+            I am a Biomedical Engineering graduate with an interest in clinical engineering, medical equipment, and healthcare technology. My learning journey combines academic foundations with practical exposure to medical equipment environments.
+          </p>
+
+          <p data-en="Beyond engineering, I explore artificial intelligence, healthcare cybersecurity, management, marketing, and entrepreneurship. I believe that meaningful progress happens when technical understanding is connected to real needs and thoughtful execution."
+             data-ar="إلى جانب الهندسة، أستكشف الذكاء الاصطناعي والأمن السيبراني في الرعاية الصحية والإدارة والتسويق وريادة الأعمال. أؤمن بأن التقدم الحقيقي يحدث عندما ترتبط المعرفة التقنية بالاحتياجات الواقعية والتنفيذ المدروس.">
+            Beyond engineering, I explore artificial intelligence, healthcare cybersecurity, management, marketing, and entrepreneurship. I believe that meaningful progress happens when technical understanding is connected to real needs and thoughtful execution.
+          </p>
+
+          <p data-en="This website documents my professional development, projects, practical learning, and knowledge-sharing activities."
+             data-ar="يوثق هذا الموقع تطوري المهني ومشاريعي وتعلمي العملي وأنشطتي في نقل المعرفة.">
+            This website documents my professional development, projects, practical learning, and knowledge-sharing activities.
+          </p>
+        </div>
+
+        <aside class="focus-panel">
+          <h3 data-en="My Professional Focus" data-ar="محاور تركيزي المهني">My Professional Focus</h3>
+          <ul class="focus-list">
+            <li data-en="Clinical Engineering & HTM" data-ar="الهندسة السريرية وإدارة التكنولوجيا الصحية">Clinical Engineering & HTM</li>
+            <li data-en="Medical Equipment Support & Safety" data-ar="دعم الأجهزة الطبية وسلامتها">Medical Equipment Support & Safety</li>
+            <li data-en="AI in Healthcare & Medical Imaging" data-ar="الذكاء الاصطناعي والتصوير الطبي">AI in Healthcare & Medical Imaging</li>
+            <li data-en="Healthcare Cybersecurity & Informatics" data-ar="الأمن السيبراني والمعلوماتية الصحية">Healthcare Cybersecurity & Informatics</li>
+            <li data-en="Training, Research & Innovation" data-ar="التدريب والبحث والابتكار">Training, Research & Innovation</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="Practical Learning" data-ar="التعلم العملي">Practical Learning</div>
+        <h2 data-en="Professional <span class='gradient-text'>Experience</span>" data-ar="<span class='gradient-text'>الخبرة</span> والتعلم المهني">
+          Professional <span class="gradient-text">Experience</span>
+        </h2>
+        <p data-en="Selected practical exposure and learning environments in medical equipment and healthcare engineering." data-ar="نماذج من التعرض العملي وبيئات التعلم في مجال الأجهزة الطبية والهندسة الصحية.">
+          Selected practical exposure and learning environments in medical equipment and healthcare engineering.
+        </p>
+      </div>
+
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-marker">⚙</div>
+          <div>
+            <h3 data-en="Tihama Al-Harith" data-ar="شركة تهامة الحارث">Tihama Al-Harith</h3>
+            <p data-en="Trainee | Medical Equipment Environment. Exposure to medical technology, equipment support, and professional field learning."
+               data-ar="متدرب | بيئة الأجهزة الطبية. التعرف على التكنولوجيا الطبية ودعم الأجهزة والتعلم المهني الميداني.">
+              Trainee | Medical Equipment Environment. Exposure to medical technology, equipment support, and professional field learning.
+            </p>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-marker">▦</div>
+          <div>
+            <h3 data-en="CT Installation – New Lab" data-ar="تركيب جهاز CT – New Lab">CT Installation – New Lab</h3>
+            <p data-en="Practical participation in a CT installation environment, gaining exposure to equipment installation processes and technical coordination."
+               data-ar="مشاركة عملية في بيئة تركيب جهاز التصوير المقطعي، والتعرف على إجراءات التركيب والتنسيق الفني.">
+              Practical participation in a CT installation environment, gaining exposure to equipment installation processes and technical coordination.
+            </p>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-marker">⌁</div>
+          <div>
+            <h3 data-en="Ultrasound Preventive Maintenance – Naskan Hospital" data-ar="الصيانة الوقائية للألتراساوند – مستشفى نسكان">Ultrasound Preventive Maintenance – Naskan Hospital</h3>
+            <p data-en="Practical exposure to preventive maintenance activities for ultrasound systems."
+               data-ar="تعرض عملي لأنشطة الصيانة الوقائية لأنظمة الموجات فوق الصوتية.">
+              Practical exposure to preventive maintenance activities for ultrasound systems.
+            </p>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-marker">✚</div>
+          <div>
+            <h3 data-en="Medical Equipment – Hospital Environments" data-ar="الأجهزة الطبية – بيئات المستشفيات">Medical Equipment – Hospital Environments</h3>
+            <p data-en="Practical exposure to dialysis machines, sterilizers, ventilators, anesthesia machines, infusion pumps, and syringe pumps."
+               data-ar="تعرض عملي لأجهزة الغسيل الكلوي والتعقيم وأجهزة التنفس والتخدير ومضخات المحاليل ومضخات الحقن.">
+              Practical exposure to dialysis machines, sterilizers, ventilators, anesthesia machines, infusion pumps, and syringe pumps.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="Selected Work" data-ar="أعمال مختارة">Selected Work</div>
+        <h2 data-en="Projects & <span class='gradient-text'>Innovation</span>" data-ar="المشاريع و<span class='gradient-text'>الابتكار</span>">
+          Projects & <span class="gradient-text">Innovation</span>
+        </h2>
+        <p data-en="A selection of engineering and technology projects developed through learning, experimentation, and applied research." data-ar="مجموعة من المشاريع الهندسية والتقنية التي تطورت من خلال التعلم والتجربة والبحث التطبيقي.">
+          A selection of engineering and technology projects developed through learning, experimentation, and applied research.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card project-card">
+          <span class="project-label" data-en="Graduation Project" data-ar="مشروع التخرج">Graduation Project</span>
+          <h3 data-en="AI-Assisted Diabetic Retinopathy Screening" data-ar="نظام مساعد لفحص اعتلال الشبكية السكري بالذكاء الاصطناعي">AI-Assisted Diabetic Retinopathy Screening</h3>
+          <p data-en="A prototype exploring smartphone-based retinal imaging, 3D-printed optical components, deep learning, and explainable AI to support diabetic retinopathy screening research."
+             data-ar="نموذج أولي يستكشف تصوير الشبكية باستخدام الهاتف الذكي ومكونات بصرية مطبوعة ثلاثياً والتعلم العميق والذكاء الاصطناعي القابل للتفسير لدعم أبحاث فحص اعتلال الشبكية السكري.">
+            A prototype exploring smartphone-based retinal imaging, 3D-printed optical components, deep learning, and explainable AI to support diabetic retinopathy screening research.
+          </p>
+          <div class="tag-list">
+            <span class="tag">TensorFlow</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Grad-CAM</span>
+            <span class="tag">3D Printing</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="project-label" data-en="Healthcare Initiative" data-ar="مبادرة في القطاع الصحي">Healthcare Initiative</span>
+          <h3>MEDIX SOLUTIONS</h3>
+          <p data-en="An emerging healthcare engineering solutions concept connecting healthcare needs with technical review, engineering expertise, and coordinated service delivery."
+             data-ar="مفهوم ناشئ للحلول الهندسية الصحية يربط احتياجات القطاع الصحي بالمراجعة الفنية والخبرات الهندسية وتنسيق تقديم الخدمات.">
+            An emerging healthcare engineering solutions concept connecting healthcare needs with technical review, engineering expertise, and coordinated service delivery.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Healthcare Engineering</span>
+            <span class="tag">Digital Platform</span>
+            <span class="tag">Innovation</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="project-label" data-en="HTM Education" data-ar="التعليم في إدارة التكنولوجيا الصحية">HTM Education</span>
+          <h3 data-en="Healthcare Technology Management" data-ar="إدارة التكنولوجيا الصحية">Healthcare Technology Management</h3>
+          <p data-en="Educational work and learning resources focused on the medical device life cycle, maintenance management, safety, and healthcare technology."
+             data-ar="أعمال تعليمية وموارد معرفية تركز على دورة حياة الأجهزة الطبية وإدارة الصيانة والسلامة والتكنولوجيا الصحية.">
+            Educational work and learning resources focused on the medical device life cycle, maintenance management, safety, and healthcare technology.
+          </p>
+          <div class="tag-list">
+            <span class="tag">HTM</span>
+            <span class="tag">Training</span>
+            <span class="tag">Medical Devices</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="notice"
+           data-en="Project descriptions reflect prototypes, learning activities, or practical exposure. They should not be interpreted as claims of clinical approval or independent professional certification."
+           data-ar="تعكس أوصاف المشاريع نماذج أولية أو أنشطة تعلم أو تعرضاً عملياً، ولا تعني الحصول على اعتماد سريري أو شهادة مهنية مستقلة.">
+        Project descriptions reflect prototypes, learning activities, or practical exposure. They should not be interpreted as claims of clinical approval or independent professional certification.
+      </div>
+    </section>
+
+    <section class="section container" id="medix">
+      <div class="initiative">
+        <div class="eyebrow">Healthcare Engineering Initiative</div>
+        <h3>MEDIX <span class="gradient-text">SOLUTIONS</span></h3>
+        <p data-en="Your Partner in Better Healthcare. An emerging initiative focused on integrated engineering solutions for healthcare facilities and individuals, from medical equipment support to broader healthcare facility needs."
+           data-ar="شريكك نحو رعاية صحية أفضل. مبادرة ناشئة تركز على الحلول الهندسية المتكاملة للمنشآت الصحية والأفراد، من دعم الأجهزة الطبية إلى احتياجات المنشآت الصحية الأوسع.">
+          Your Partner in Better Healthcare. An emerging initiative focused on integrated engineering solutions for healthcare facilities and individuals, from medical equipment support to broader healthcare facility needs.
+        </p>
+        <a class="btn btn-outline" href="https://s-yucca-13x00h6.mystrikingly.com/" target="_blank" rel="noopener noreferrer" data-en="Explore MEDIX →" data-ar="استكشف MEDIX ←">
+          Explore MEDIX →
+        </a>
+      </div>
+    </section>
+
+    <section class="section container" id="knowledge">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="Knowledge & Resources" data-ar="المعرفة والموارد">Knowledge & Resources</div>
+        <h2 data-en="A Space for <span class='gradient-text'>Learning</span>" data-ar="مساحة من أجل <span class='gradient-text'>التعلم</span>">
+          A Space for <span class="gradient-text">Learning</span>
+        </h2>
+        <p data-en="The knowledge center and professional library will bring together articles, educational resources, research notes, and selected professional documents."
+           data-ar="سيجمع المركز المعرفي والمكتبة المهنية المقالات والموارد التعليمية والملاحظات البحثية ومجموعة مختارة من الوثائق المهنية.">
+          The knowledge center and professional library will bring together articles, educational resources, research notes, and selected professional documents.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card coming-soon">
+          <span class="coming-label" data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+          <h3 data-en="Knowledge Center" data-ar="المركز المعرفي">Knowledge Center</h3>
+          <p data-en="Articles and insights on biomedical engineering, HTM, AI in healthcare, medical devices, and innovation."
+             data-ar="مقالات ورؤى حول الهندسة الطبية الحيوية وإدارة التكنولوجيا الصحية والذكاء الاصطناعي والأجهزة الطبية والابتكار.">
+            Articles and insights on biomedical engineering, HTM, AI in healthcare, medical devices, and innovation.
+          </p>
+        </article>
+
+        <article class="card coming-soon">
+          <span class="coming-label" data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+          <h3 data-en="Professional Library" data-ar="المكتبة المهنية">Professional Library</h3>
+          <p data-en="A curated collection of learning materials, presentations, technical references, and selected documents."
+             data-ar="مجموعة منظمة من المواد التعليمية والعروض التقديمية والمراجع الفنية والوثائق المختارة.">
+            A curated collection of learning materials, presentations, technical references, and selected documents.
+          </p>
+        </article>
+
+        <article class="card coming-soon">
+          <span class="coming-label" data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+          <h3 data-en="Research & Publications" data-ar="الأبحاث والمنشورات">Research & Publications</h3>
+          <p data-en="Research projects, technical explorations, and future publications in healthcare technology."
+             data-ar="المشاريع البحثية والاستكشافات التقنية والمنشورات المستقبلية في مجال التكنولوجيا الصحية.">
+            Research projects, technical explorations, and future publications in healthcare technology.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <div class="eyebrow" data-en="Education & Development" data-ar="التعليم والتطوير">Education & Development</div>
+        <h2 data-en="Continuous <span class='gradient-text'>Development</span>" data-ar="<span class='gradient-text'>تطوير</span> مستمر">
+          Continuous <span class="gradient-text">Development</span>
+        </h2>
+        <p data-en="Academic foundations and selected learning experiences that contribute to my professional development."
+           data-ar="أساس أكاديمي وتجارب تعليمية مختارة تسهم في تطوير مسيرتي المهنية.">
+          Academic foundations and selected learning experiences that contribute to my professional development.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">🎓</div>
+          <h3 data-en="Bachelor's Degree in Biomedical Engineering" data-ar="بكالوريوس الهندسة الطبية الحيوية">Bachelor's Degree in Biomedical Engineering</h3>
+          <p data-en="Academic background in biomedical engineering and medical technology."
+             data-ar="خلفية أكاديمية في الهندسة الطبية الحيوية والتكنولوجيا الطبية.">
+            Academic background in biomedical engineering and medical technology.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📘</div>
+          <h3 data-en="CT & MRI Physics and Protocols" data-ar="فيزياء وبروتوكولات CT وMRI">CT & MRI Physics and Protocols</h3>
+          <p data-en="Training course – Sana'a University / USE Training Center, 2024–2025."
+             data-ar="دورة تدريبية – جامعة صنعاء / مركز USE للتدريب، 2024–2025.">
+            Training course – Sana'a University / USE Training Center, 2024–2025.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">✦</div>
+          <h3 data-en="Additional Professional Learning" data-ar="تعلم مهني إضافي">Additional Professional Learning</h3>
+          <p data-en="Selected learning in product management, content marketing, and professional training."
+             data-ar="تعلم مختار في إدارة المنتجات والتسويق بالمحتوى والتدريب المهني.">
+            Selected learning in product management, content marketing, and professional training.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-box">
+        <div class="eyebrow" data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</div>
+        <h2 data-en="Ideas Grow Through <span class='gradient-text'>Connection</span>" data-ar="الأفكار تنمو من خلال <span class='gradient-text'>التواصل</span>">
+          Ideas Grow Through <span class="gradient-text">Connection</span>
+        </h2>
+        <p data-en="Open to professional connections, knowledge exchange, collaboration, and meaningful opportunities in biomedical engineering and healthcare technology."
+           data-ar="أرحب بالتواصل المهني وتبادل المعرفة والتعاون والفرص ذات القيمة في الهندسة الطبية الحيوية والتكنولوجيا الصحية.">
+          Open to professional connections, knowledge exchange, collaboration, and meaningful opportunities in biomedical engineering and healthcare technology.
+        </p>
+
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:bmerafat@gmail.com" data-en="Email Me" data-ar="راسلني">Email Me</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/bme-rafat-ameen-11a883421" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-outline" href="https://github.com/rafatalqhtani-svg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Rafat Ameen Qahtan. 
+        <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span>
+      </p>
+      <p style="margin-top:7px" data-en="Engineering Mind. Business Vision. Innovative Thinking." data-ar="عقلية هندسية. رؤية إدارية وتجارية. تفكير ابتكاري.">
+        Engineering Mind. Business Vision. Innovative Thinking.
       </p>
     </div>
+  </footer>
 
-    <div class="timeline">
-      <div class="timeline-item">
-        <small>TIHAMA AL-HARITH</small>
-        <h3 data-ar="تدريب في مجال الأجهزة الطبية" data-en="Medical Equipment Training">Medical Equipment Training</h3>
-        <p data-ar="تدريب وتعرض عملي في مجال الأجهزة الطبية ضمن بيئة شركة تعمل في حلول وتقنيات الأجهزة الطبية، مع اهتمام بأجهزة Siemens."
-           data-en="Training and practical exposure in medical equipment within a company working in medical technology solutions, with an interest in Siemens equipment.">
-          Training and practical exposure in medical equipment within a company working in medical technology solutions, with an interest in Siemens equipment.
-        </p>
-      </div>
+  <script>
+    const languageBtn = document.getElementById("languageBtn");
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
 
-      <div class="timeline-item">
-        <small>HOSPITAL ENVIRONMENTS</small>
-        <h3 data-ar="الصيانة والتطبيق العملي للأجهزة الطبية" data-en="Hospital Medical Equipment Practice">Hospital Medical Equipment Practice</h3>
-        <p data-ar="تجارب عملية وتدريبية شملت أجهزة التنفس الصناعي والتخدير ومضخات الحقن والمحاليل وأجهزة غسيل الكلى والتعقيم والموجات فوق الصوتية."
-           data-en="Practical exposure involving ventilators, anesthesia machines, infusion and syringe pumps, dialysis machines, sterilizers and ultrasound systems.">
-          Practical exposure involving ventilators, anesthesia machines, infusion and syringe pumps, dialysis machines, sterilizers and ultrasound systems.
-        </p>
-      </div>
+    let currentLanguage = "en";
 
-      <div class="timeline-item">
-        <small>NEW LAB</small>
-        <h3 data-ar="المشاركة في تركيب جهاز CT" data-en="CT Installation Exposure">CT Installation Exposure</h3>
-        <p data-ar="مشاركة عملية في أعمال تركيب جهاز التصوير المقطعي."
-           data-en="Practical participation in CT scanner installation activities.">
-          Practical participation in CT scanner installation activities.
-        </p>
-      </div>
+    function setLanguage(language) {
+      currentLanguage = language;
 
-      <div class="timeline-item">
-        <small>NASKAN HOSPITAL</small>
-        <h3 data-ar="الصيانة الوقائية لأجهزة الموجات فوق الصوتية" data-en="Ultrasound Preventive Maintenance">Ultrasound Preventive Maintenance</h3>
-        <p data-ar="مشاركة في أعمال الصيانة الوقائية لأجهزة الموجات فوق الصوتية."
-           data-en="Participation in preventive maintenance activities for ultrasound equipment.">
-          Participation in preventive maintenance activities for ultrasound equipment.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+      document.documentElement.lang = language;
+      document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+      document.body.dir = language === "ar" ? "rtl" : "ltr";
 
-<section id="projects" style="background:#091a2e">
-  <div class="container">
-    <div class="section-title">
-      <small>04 / PROJECTS & RESEARCH</small>
-      <h2 data-ar="مشاريعي وابتكاراتي" data-en="Projects & Innovation">Projects & Innovation</h2>
-    </div>
+      document.querySelectorAll("[data-en][data-ar]").forEach(element => {
+        const value = element.getAttribute("data-" + language);
 
-    <div class="grid">
-      <div class="item">
-        <div class="icon">👁️</div>
-        <h3>AI Diabetic Retinopathy Screening</h3>
-        <p data-ar="مشروع للكشف المساعد عن اعتلال الشبكية السكري باستخدام الهاتف الذكي والبصريات المطبوعة ثلاثياً والتعلم العميق، مع تصور لتفسير النتائج باستخدام Grad-CAM."
-           data-en="A smartphone-based diabetic retinopathy screening project combining 3D-printed optics, deep learning and explainable AI using Grad-CAM.">
-          A smartphone-based diabetic retinopathy screening project combining 3D-printed optics, deep learning and explainable AI using Grad-CAM.
-        </p>
-      </div>
+        if (value !== null) {
+          element.innerHTML = value;
+        }
+      });
 
-      <div class="item">
-        <div class="icon">💻</div>
-        <h3>Healthcare Software Development</h3>
-        <p data-ar="الاهتمام بتطوير تطبيقات وحلول رقمية تخدم المجال الصحي باستخدام Flutter وPython وFlask."
-           data-en="Exploring healthcare applications and digital solutions using Flutter, Python and Flask.">
-          Exploring healthcare applications and digital solutions using Flutter, Python and Flask.
-        </p>
-      </div>
+      languageBtn.textContent = language === "en" ? "العربية" : "English";
 
-      <div class="item">
-        <div class="icon">📚</div>
-        <h3>HTM Educational Resources</h3>
-        <p data-ar="إعداد محتوى ومواد تدريبية في إدارة التكنولوجيا الصحية ودورة حياة الأجهزة الطبية."
-           data-en="Developing educational content and training resources on HTM and the medical equipment lifecycle.">
-          Developing educational content and training resources on HTM and the medical equipment lifecycle.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+      document.title = language === "en"
+        ? "Rafat Ameen Qahtan | Biomedical Engineer & Healthcare Technology"
+        : "رأفت أمين قائد قحطان | مهندس طبي حيوي والتكنولوجيا الصحية";
 
-<section id="medix">
-  <div class="container">
-    <div class="section-title">
-      <small>05 / MY INITIATIVE</small>
-      <h2 data-ar="مشروعي الحالي" data-en="My Current Initiative">My Current Initiative</h2>
-    </div>
+      document.querySelector('meta[name="description"]').content =
+        language === "en"
+          ? "Official professional portfolio of Rafat Ameen Qahtan, Biomedical Engineer exploring clinical engineering, healthcare technology, AI in healthcare, management, and innovation."
+          : "الموقع المهني الرسمي لرأفت أمين قائد قحطان، مهندس طبي حيوي مهتم بالهندسة السريرية والتكنولوجيا الصحية والذكاء الاصطناعي والإدارة والابتكار.";
+    }
 
-    <div class="project-feature">
-      <span class="project-tag">HEALTHCARE ENGINEERING SOLUTIONS</span>
-      <h3>MEDIX SOLUTIONS</h3>
-
-      <h4 data-ar="حلول هندسية متكاملة للقطاع الصحي"
-          data-en="Integrated Engineering Solutions for Healthcare">
-        Integrated Engineering Solutions for Healthcare
-      </h4>
-
-      <br>
-
-      <p data-ar="MEDIX SOLUTIONS مبادرة ومشروع في مجال الحلول الهندسية الصحية، يهدف إلى ربط احتياجات المنشآت الصحية والأفراد بالخبرات الهندسية والفنية المناسبة، وتقديم حلول تتجاوز الصيانة التقليدية إلى دعم تجهيز المنشآت الصحية وإدارة احتياجاتها التقنية."
-         data-en="MEDIX SOLUTIONS is a healthcare engineering initiative designed to connect healthcare facilities and individuals with suitable engineering and technical expertise, extending beyond routine maintenance toward healthcare facility solutions and technology support.">
-        MEDIX SOLUTIONS is a healthcare engineering initiative designed to connect healthcare facilities and individuals with suitable engineering and technical expertise, extending beyond routine maintenance toward healthcare facility solutions and technology support.
-      </p>
-
-      <br>
-      <div class="skills">
-        <span class="skill">Healthcare Engineering</span>
-        <span class="skill">Medical Equipment</span>
-        <span class="skill">Technical Support</span>
-        <span class="skill">Facility Solutions</span>
-        <span class="skill">Digital Platform</span>
-      </div>
-
-      <br>
-      <a href="mailto:bmerafat@gmail.com?subject=MEDIX%20SOLUTIONS" class="btn primary">
-        Contact About MEDIX
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="training" style="background:#091a2e">
-  <div class="container">
-    <div class="section-title">
-      <small>06 / TRAINING & EDUCATION</small>
-      <h2 data-ar="التدريب والتعليم والشهادات" data-en="Training, Education & Certificates">Training, Education & Certificates</h2>
-    </div>
-
-    <div class="grid">
-      <div class="item">
-        <div class="icon">🎓</div>
-        <h3>Bachelor's Degree</h3>
-        <p>Biomedical Engineering</p>
-      </div>
-      <div class="item">
-        <div class="icon">🏥</div>
-        <h3>CT & MRI Physics and Protocols</h3>
-        <p>Sana'a University / USE Training Center — 2024–2025.</p>
-      </div>
-      <div class="item">
-        <div class="icon">📈</div>
-        <h3>Product Management</h3>
-        <p>Edraak — Online learning.</p>
-      </div>
-      <div class="item">
-        <div class="icon">✍️</div>
-        <h3>Content Marketing Essentials</h3>
-        <p>Semrush Academy — SEO and AI Search.</p>
-      </div>
-      <div class="item">
-        <div class="icon">🎤</div>
-        <h3>Trainer Development</h3>
-        <p>Trainer Code course and professional training development.</p>
-      </div>
-      <div class="item">
-        <div class="icon">📖</div>
-        <h3>HTM Workshops</h3>
-        <p>Healthcare Technology Management and medical equipment lifecycle education.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="resources">
-  <div class="container">
-    <div class="section-title">
-      <small>07 / DOCUMENTATION</small>
-      <h2 data-ar="ملفات الأعمال والمكتبة المهنية" data-en="Work Portfolio & Professional Library">Work Portfolio & Professional Library</h2>
-      <p data-ar="ستتوفر هنا تقاريري ومشاريعي وعروضي وملفاتي الفنية."
-         data-en="Reports, projects, presentations and technical documents will be published here.">
-        Reports, projects, presentations and technical documents will be published here.
-      </p>
-    </div>
-
-    <div class="panel">
-      <p data-ar="هذا القسم قيد التجهيز. ستتم إضافة ملفات PDF والسير الذاتية والعروض التقديمية والأدلة الفنية بعد مراجعتها وتجهيز نسخ مناسبة للنشر."
-         data-en="This section is being prepared. Public-ready PDFs, CVs, presentations and technical resources will be added after review.">
-        This section is being prepared. Public-ready PDFs, CVs, presentations and technical resources will be added after review.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container">
-    <div class="contact-box">
-      <small class="eyebrow">LET'S CONNECT</small>
-      <h2 data-ar="لنبنِ مستقبلاً صحياً أفضل" data-en="Let's Build a Better Healthcare Future">
-        Let's Build a Better Healthcare Future
-      </h2>
-      <p data-ar="للتواصل المهني أو التعاون أو مناقشة المشاريع والأفكار."
-         data-en="For professional networking, collaboration, projects and new ideas.">
-        For professional networking, collaboration, projects and new ideas.
-      </p>
-
-      <div class="actions" style="justify-content:center">
-        <a class="btn primary" href="mailto:bmerafat@gmail.com">Email Me</a>
-        <a class="btn" href="https://www.linkedin.com/in/bme-rafat-ameen-11a883421" target="_blank">LinkedIn ↗</a>
-      </div>
-
-      <br>
-      <p>bmerafat@gmail.com</p>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container">
-    <p>© <span id="year"></span> Rafat Ameen Qahtan. All Rights Reserved.</p>
-    <p>Biomedical Engineering | Healthcare Technology | Innovation</p>
-  </div>
-</footer>
-
-<script>
-  let currentLang = "en";
-
-  function toggleLanguage() {
-    currentLang = currentLang === "en" ? "ar" : "en";
-
-    document.documentElement.lang = currentLang;
-    document.body.classList.toggle("ar", currentLang === "ar");
-
-    document.querySelectorAll("[data-ar]").forEach(element => {
-      element.textContent = element.getAttribute("data-" + currentLang);
+    languageBtn.addEventListener("click", () => {
+      setLanguage(currentLanguage === "en" ? "ar" : "en");
     });
 
-    document.querySelector(".lang-btn").textContent =
-      currentLang === "en" ? "العربية" : "English";
-  }
+    menuBtn.addEventListener("click", () => {
+      const isOpen = mobileMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuBtn.textContent = isOpen ? "×" : "☰";
+    });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
 
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    setLanguage("en");
+  </script>
 </body>
+</html>
+
 </html>
